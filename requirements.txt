@@ -1,0 +1,25 @@
+# --- Orchestration & Core ---
+langchain
+langchain-core
+langchain-community
+langgraph
+langsmith
+
+# --- LLM Integration ---
+# Add whichever provider you are using (Groq, OpenAI, Anthropic, etc.)
+langchain-openai
+langchain-groq
+
+# --- Tools & Knowledge ---
+tavily-python
+llama-index
+pageindex
+
+# --- Frontend & Backend ---
+streamlit
+fastapi
+uvicorn
+
+# --- Utilities ---
+python-dotenv
+pydantic
